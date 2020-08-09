@@ -32,7 +32,7 @@ Then rename the file called `_sensitives.py` to `sensitives.py` with details of 
 
 ## Running
 
-Running can be done with pm2 or CMD, to run the file in pm2 cd to the main autocord directory and type `pm2 start autocord/__main__.py` otherwise type `py3 or python3 (if you're on windows) -m autocord`
+Running can be done with pm2 or CMD, to run the file in pm2 cd to the main tf2-autocord directory and type `pm2 start autocord/__main__.py` otherwise type `py3 or python3 (if you're on windows) autocord`
 
 
 If you can't figure out how to get any of these, first check on the internet & then if you still can't find them DM me or use the `#help` channel on the [discord server](https://discord.gg/sx4Ytdj).
