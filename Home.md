@@ -25,7 +25,7 @@ Secondly download python's latest version & [git](https://git-scm.com/downloads)
 Clone all the files by typing `git clone https://github.com/Gobot1234/tf2-autocord.git` into CMD somewhere on your HDD or a VPS. On windows it will be in `C:\Users\User`.
 
 ## Setup
-Next type `cd tf2-autocord & py3 -m pip install -U .` (for windows it'll be something along the lines of `python3 -m pip install -U .` after cding to the folder)
+Next type `cd tf2-autocord & py3 -m pip install -U -r requirements.txt` (for windows it'll be something along the lines of `python3 -m pip install -U -r requirements.txt` after cding to the folder)
 
 Then enter preferences into a file called `_preferences.py`, which you need to rename to `preferences.py`
 Then rename the file called `_sensitives.py` to `sensitives.py` with details of your personal Steam account & your Discord bot's token into.
