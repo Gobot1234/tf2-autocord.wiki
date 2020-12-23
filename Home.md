@@ -5,19 +5,10 @@ Welcome to the tf2-autocord wiki!
 A Discord bot that effectively negates the need for Steam Chat. Put any issues in `#help` or if you find any errors in my code put them in `#lol-wtf-happened` or any errors if you crash along with the most recent log from the logs folder for debugging purposes
 
 ## Discord Side
-Firstly create yourself a discord bot [here](https://discordapp.com/developers/applications).
 
- - Click New Application.
+Follow https://discordpy.readthedocs.io/en/latest/discord.html and https://discordpy.readthedocs.io/en/latest/intents.html#privileged-intents
 
- - Type your bot's name & click create.
-
- - Click on the sidebar where it says bot.
-
- - Click Add Bot.
-
- - Then click the button to copy your token, store this for later.
-
- - Invite your bot using the OAuth2 tab, scroll down to scopes & in there click bot & copy & paste the generated URL into your search bar & send it to @Gobot1234#2435 & have it added to the tf2-autocord server.
+Finally copy & paste the invite URL & send it to @Gobot1234#2435 & have it added to the tf2-autocord server.
 
 
 ## [Download Python](https://www.python.org/downloads)
